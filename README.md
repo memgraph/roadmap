@@ -1,8 +1,8 @@
 # Roadmap 🗺️
 
-Last update 2026-09-29
-<img width="1273" height="1051" alt="Screenshot 2026-09-29 at 4 16 56 PM" src="https://github.com/user-attachments/assets/560dcacf-798f-46ca-b281-94347a4bb5fc" />
-*the next update ETA 2026-10-20 ⏳
+Last update 2026-11-03
+<img width="1812" height="1107" alt="Screenshot 2026-11-03 at 8 06 15 PM" src="https://github.com/user-attachments/assets/910dd317-4f53-4820-840b-7aa3c6037a07" />
+*the next update ETA 2026-12-04 ⏳
 
 ## Release Cycle ♻️
 
